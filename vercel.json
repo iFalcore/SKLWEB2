@@ -1,0 +1,20 @@
+{
+  "rewrites": [
+    {
+      "source": "/favicon.ico",
+      "destination": "https://skaleverse.webflow.io/favicon.ico"
+    },
+    {
+      "source": "/robots.txt",
+      "destination": "https://skaleverse.webflow.io/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "https://skaleverse.webflow.io/sitemap.xml"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "https://skaleverse.webflow.io/$1"
+    }
+  ]
+}
